@@ -50,6 +50,7 @@ There are no wallet addresses, market names or timestamps, by design: together w
 - The 1 cent worse entry is an assumption, not a recorded fill.
 - Positions are held to resolution. Selling early was not tested.
 - One person can run several wallets. Bots are included.
+- Most of the data is from before the November 20 fee change.
 - The data ends before new Polymarket markets moved to Protocol V2.
 
 ## License
